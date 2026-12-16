@@ -1,12 +1,1 @@
-- 👋 Hi, I’m @DoKhacQuyen94
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning: Học Viện Công Nghệ Bưu Chính Viễn Thông
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me: https://facebook.com/dokhacquyen0904
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-<!---
-DoKhacQuyen94/DoKhacQuyen94 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi, I’m Đỗ Khắc Quyền\n\n### Aspiring Full-Stack Developer | Java · Spring Boot · React · TypeScript\n\nI’m a PTIT student focused on building web applications from the backend to the user interface. I enjoy working with REST APIs, responsive frontends, relational databases, and deployment workflows.\n\n### Tech stack\n\n`Java` `Spring Boot` `React` `TypeScript` `JavaScript` `HTML/CSS` `SQL` `Docker` `GitHub Actions`\n\n### Featured projects\n\n- [CinemaBox](https://github.com/DoKhacQuyen94/cinemabox_) — Java cinema-booking backend and API.\n- [Project ReactJS](https://github.com/DoKhacQuyen94/Project_ReactJS) — React/TypeScript project with separate client and server.\n- [Java Web Cinema Booking](https://github.com/DoKhacQuyen94/JavaWeb_Project_HeThongDatVeXemPhim) — Java and HTML cinema ticket-booking application.\n\n### Currently learning\n\nBuilding production-ready full-stack applications, improving API design, and strengthening testing and CI/CD practices.\n\n### Connect\n\n[Facebook](https://facebook.com/dokhacquyen0904)
