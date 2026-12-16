@@ -6,7 +6,7 @@ I'm an Information Technology student at **PTIT** (Posts and Telecommunications 
 
 - 🔭 Currently building full-stack applications with **Spring Boot** & **React / TypeScript**
 - 🌱 Focusing on **System Design, Clean Architecture, Testing, and CI/CD (Docker & GitHub Actions)**
-- 📫 Reach me at **quyendk.b24dtcn380@stu.ptit.edu.vn**
+- 📫 Reach me at **dkqyt0904@gmail.com**
 
 ---
 
